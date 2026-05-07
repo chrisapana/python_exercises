@@ -1,0 +1,111 @@
+INSTRUCTIONS
+
+Write your programs in Python
+Ensure your code is well commented
+Remember to Test your programs 
+
+
+
+EXERCISE 1: VARIABLES AND COMMENTS
+	Write a Python program that creates variables to store the following information about a student:
+- Name
+- Age
+- Program of study
+- GPA
+
+	Display the information in a clear sentence.
+
+	Add comments explaining what each variable represents.
+
+
+EXERCISE 2: USER INPUT
+Write a program that:
+	Asks the user to enter:
+   - Their name
+   - Their age
+   - Their favourite programming language
+
+	Display a message summarizing the information entered by the user.
+
+EXERCISE 3: ARITHMETIC OPERATIONS
+Write a program that:
+	Asks the user to enter two numbers.
+	Display the results of:
+   - Addition
+   - Subtraction
+   - Multiplication
+   - Division
+   - Modulus
+   - Exponentiation
+
+
+EXERCISE 4: IF STATEMENTS AND COMPARISON OPERATORS
+Write a program that asks the user to enter their exam score.
+Use if statements to determine the grade according to the following:
+
+70 and above : A
+60 – 69 : B
+50 – 59 : C
+45 – 49 : D
+Below 45 : F
+
+EXERCISE 5: FOR LOOP
+Write a program that uses a for loop to display the multiplication table of 5 from 1 to 12.
+
+EXERCISE 6: LISTS
+Write a program that:
+1. Creates a list containing 5 programming languages.
+2. Displays all languages using a loop.
+3. Allows the user to add another language.
+4. Displays the updated list.
+
+EXERCISE 7: TUPLES
+Create a tuple containing the cities:
+Accra, Kumasi, Tamale, Cape Coast.
+Write a program that:
+1. Displays all the cities.
+2. Displays the first and last city in the tuple.
+
+EXERCISE 8: DICTIONARIES
+Create a dictionary to store student details:
+Name, Age, Program, Level.
+
+Write a program that:
+1. Displays each key and value.
+2. Allows the user to update the level.
+
+EXERCISE 9: FUNCTIONS
+Write a function called calculate_area().
+The function should:
+1. Ask the user to enter the radius of a circle.
+2. Calculate the area of the circle.
+3. Display the result using the formula: A=πr^2.
+
+EXERCISE 10: CLASSES
+Create a class called Student with the following attributes:
+- name
+- age
+- program
+
+Create an object of the class and display the student information.
+
+
+
+EXERCISE 11: INHERITANCE
+Create a base class called Person containing:
+- name
+- age
+
+Create a derived class called Student that inherits from Person and adds:
+- program
+- level
+
+Create an object and display the information.
+
+EXERCISE 12: MODULES
+Write a program that imports the math module.
+Allow the user to enter a number and display:
+- Square root
+- Power of 2
+- Value of π.
+
